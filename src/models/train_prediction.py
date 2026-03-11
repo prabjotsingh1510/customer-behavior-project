@@ -107,7 +107,7 @@ def train_prediction_models(data_path: str, model_dir: str):
     best_model_path = os.path.join(model_dir, 'best_purchase_predictor.joblib')
     
     # Save the model and required features to regenerate input properly
-    joblib.save({
+    joblib.dump({
         'model': best_model, 
         'features': features,
         'model_name': best_name,

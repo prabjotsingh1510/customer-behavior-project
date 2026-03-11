@@ -56,7 +56,7 @@ def train_segmentation_model(data_path: str, model_path: str):
     print(cluster_summary)
 
     os.makedirs(os.path.dirname(model_path), exist_ok=True)
-    joblib.save({'model': kmeans, 'features': valid_features, 'preprocessor_state': {'scaler': prep.scaler, 'encoders': prep.label_encoders}}, model_path)
+    joblib.dump({'model': kmeans, 'features': valid_features, 'preprocessor_state': {'scaler': prep.scaler, 'encoders': prep.label_encoders}}, model_path)
     print(f"Model saved to {model_path}")
     
 if __name__ == "__main__":

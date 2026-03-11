@@ -72,7 +72,7 @@ class DataPreprocessor:
         
     def save(self, filepath: str):
         """Save preprocessor state."""
-        joblib.save({'scaler': self.scaler, 'encoders': self.label_encoders}, filepath)
+        joblib.dump({'scaler': self.scaler, 'encoders': self.label_encoders}, filepath)
         
     def load(self, filepath: str):
         """Load preprocessor state."""

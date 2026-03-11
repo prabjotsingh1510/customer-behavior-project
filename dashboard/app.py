@@ -6,6 +6,7 @@ import plotly.graph_objects as go
 import os
 import sys
 import matplotlib.pyplot as plt
+import joblib
 
 # Try importing shap, handle missing gracefully if needed
 try:
