@@ -362,4 +362,4 @@ elif page == "🔌 API Documentation":
     - `GET /get_segments`: Returns hardcoded definitions or calculated clusters.
     - `GET /get_insights`: Generates business insights dynamically from the latest synthetic data source.
     """)
-    st.info("Run `uvicorn api.main:app --port 8000` locally, and visit `http://localhost:8000/docs` to view the interactive Swagger API docs.")
+    st.info("The live API is available at: [https://customer-behavior-project.onrender.com/docs](https://customer-behavior-project.onrender.com/docs)")
