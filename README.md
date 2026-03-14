@@ -63,18 +63,8 @@ customer-behavior-analysis/
    ```
    *View API documentation at `http://localhost:8000/docs`.*
 
-## Deployment
-
-This app is ready to deploy to Render, Streamlit Community Cloud, or Heroku.
-
-**For Streamlit Cloud:**
-1. Push this repository to GitHub.
-2. Sign in to [share.streamlit.io](https://share.streamlit.io).
-3. Click "New App", select this repository, and set the Main file path to `dashboard/app.py`.
-4. Deploy!
-
 *Note for production deployments: Ensure you upload your model `.joblib` files to the repository using Git LFS, or train them as part of a CI/CD build step.*
 
 ---
 
-**Live Demo:** [Placeholder for Live Link]
+**Live Demo:** [(https://customer-behavior-project-zjaermych25wybrt5g8cku.streamlit.app/)]
